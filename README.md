@@ -1,14 +1,14 @@
 <!-- ░▒▓ mrrobot-1001 :: profile ▓▒░ -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003d2b,100:00ff9c&height=160&section=header&animation=twinkling" width="100%" alt="header"/>
+  <img src="assets/banner-top.svg" width="100%" alt="dot-matrix ripple"/>
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Doto&weight=900&size=64&duration=2000&pause=4000&color=00FF9C&center=true&vCenter=true&width=900&height=90&lines=HARSH+RANA;%3E+sudo+build+--the-future" alt="HARSH RANA"/>
+  <img src="assets/name.svg" width="70%" alt="HARSH RANA"/>
 </p>
 
 <p align="center">
   <a href="https://harsh-rana-portfolio.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=Doto&weight=800&size=24&duration=2600&pause=700&color=00FF9C&center=true&vCenter=true&width=720&height=60&lines=%3E+Initializing+neural+link...;%3E+Full+Stack+Developer+%E2%9A%A1;%3E+Training+models.+Scaling+systems.;%3E+AI%2FML+%C2%B7+Full+Stack+%C2%B7+System+Design;%3E+Self-hosting+on+bare+metal+%F0%9F%90%A7;%3E+Access+granted.+Welcome%2C+friend." alt="typing"/>
+    <img src="assets/tagline.svg" width="80%" alt="Full Stack Developer · AI/ML · System Design"/>
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
 
-<h2><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=900&size=28&duration=1200&pause=60000&color=00FF9C&vCenter=true&width=700&height=44&repeat=false&lines=%24+whoami" alt="$ whoami"/></h2>
+<h2><img src="assets/h-whoami.svg" alt="$ whoami" height="45"/></h2>
 
 ```yaml
 user:        harsh_rana
@@ -38,7 +38,7 @@ stack_os:    ubuntu + docker + caddy + cloudflare tunnel
 motto:       "Control is an illusion. Ship anyway."
 ```
 
-<h2><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=900&size=28&duration=1200&pause=60000&color=00FF9C&vCenter=true&width=700&height=44&repeat=false&lines=%24+ls+.%2Fstack" alt="$ ls ./stack"/></h2>
+<h2><img src="assets/h-stack.svg" alt="$ ls ./stack" height="45"/></h2>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css&theme=dark" /><br/>
@@ -48,7 +48,7 @@ motto:       "Control is an illusion. Ship anyway."
   <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,cloudflare,nginx,vercel,git,github,githubactions,bash&theme=dark" />
 </p>
 
-<h2><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=900&size=28&duration=1200&pause=60000&color=00FF9C&vCenter=true&width=700&height=44&repeat=false&lines=%24+.%2Fdeploy+--featured" alt="$ ./deploy --featured"/></h2>
+<h2><img src="assets/h-deploy.svg" alt="$ ./deploy --featured" height="45"/></h2>
 
 <table>
   <tr>
@@ -90,7 +90,7 @@ motto:       "Control is an illusion. Ship anyway."
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
 
-<h2><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=900&size=28&duration=1200&pause=60000&color=00FF9C&vCenter=true&width=700&height=44&repeat=false&lines=%24+top+--user+mrrobot-1001" alt="$ top --user mrrobot-1001"/></h2>
+<h2><img src="assets/h-top.svg" alt="$ top --user mrrobot-1001" height="45"/></h2>
 
 <p align="center">
   <img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="100%"/>
@@ -103,7 +103,7 @@ motto:       "Control is an illusion. Ship anyway."
   <img src="https://streak-stats.demolab.com?user=mrrobot-1001&theme=radical&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=00FF9C&dates=8B949E&stroke=00FF9C&hide_border=true&date_format=j%20M%5B%20Y%5D" width="70%"/>
 </p>
 
-<h2><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=900&size=28&duration=1200&pause=60000&color=00FF9C&vCenter=true&width=700&height=44&repeat=false&lines=%24+render+--3d+contributions" alt="$ render --3d contributions"/></h2>
+<h2><img src="assets/h-3d.svg" alt="$ render --3d contributions" height="45"/></h2>
 
 <p align="center">
   <picture>
@@ -112,7 +112,7 @@ motto:       "Control is an illusion. Ship anyway."
   </picture>
 </p>
 
-<h2><img src="https://readme-typing-svg.demolab.com?font=Doto&weight=900&size=28&duration=1200&pause=60000&color=00FF9C&vCenter=true&width=700&height=44&repeat=false&lines=%24+snake+--eat+commits" alt="$ snake --eat commits"/></h2>
+<h2><img src="assets/h-snake.svg" alt="$ snake --eat commits" height="45"/></h2>
 
 <p align="center">
   <picture>
@@ -122,7 +122,7 @@ motto:       "Control is an illusion. Ship anyway."
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Doto&weight=700&size=18&duration=3000&pause=1000&color=8B949E&center=true&vCenter=true&width=600&lines=%2F%2F+widgets+regenerate+every+12h+via+GitHub+Actions;%2F%2F+connection+closed.+see+you+in+the+commit+log." alt="footer typing"/>
+  <img src="assets/footer.svg" width="75%" alt="connection closed"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:003d2b,100:000000&height=120&section=footer" width="100%"/>
+<img src="assets/banner-bottom.svg" width="100%" alt="dot-matrix ripple"/>
