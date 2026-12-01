@@ -1,80 +1,80 @@
-<!-- ░▒▓ mrrobot-1001 :: profile ▓▒░ -->
-
 <p align="center">
-  <img src="assets/banner-top.svg" width="100%" alt="dot-matrix ripple"/>
-  <br/>
-  <img src="assets/name.svg" width="70%" alt="HARSH RANA"/>
+  <img src="assets/banner-top.svg" width="100%" alt=""/>
 </p>
 
 <p align="center">
-  <a href="https://harsh-rana-portfolio.vercel.app">
-    <img src="assets/tagline.svg" width="80%" alt="Full Stack Developer · AI/ML · System Design"/>
-  </a>
+  <img src="assets/name.svg" width="62%" alt="HARSH RANA"/>
+  <br/><br/>
+  <img src="assets/tagline.svg" width="72%" alt="Full Stack Developer · AI/ML · System Design"/>
 </p>
 
 <p align="center">
-  <a href="https://harsh-rana-portfolio.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-00ff9c?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0d1117"/></a>
-  <a href="https://github.com/mrrobot-1001?tab=followers"><img src="https://img.shields.io/github/followers/mrrobot-1001?label=FOLLOWERS&style=for-the-badge&color=00ff9c&labelColor=0d1117&logo=github"/></a>
-  <img src="https://komarev.com/ghpvc/?username=mrrobot-1001&label=PROFILE%20HITS&style=for-the-badge&color=00ff9c&abbreviated=true" alt="views"/>
-  <img src="https://img.shields.io/badge/LOCATION-BENNETT%20UNIVERSITY-00ff9c?style=for-the-badge&logo=googlemaps&logoColor=00ff9c&labelColor=0d1117"/>
+  <a href="https://harsh-rana-portfolio.vercel.app"><b>portfolio</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/mrrobot-1001?tab=repositories"><b>repositories</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/mrrobot-1001?tab=followers"><b>followers</b></a>
+  &nbsp;·&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=mrrobot-1001&label=views&style=flat-square&color=6e7681" align="center" alt="views"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+<br/>
 
-<h2><img src="assets/h-whoami.svg" alt="$ whoami" height="45"/></h2>
+<h3><img src="assets/h-whoami.svg" height="30" alt="$ whoami"/></h3>
 
 ```yaml
-user:        harsh_rana
-handle:      mrrobot-1001
-role:        Full Stack Developer // AI-ML Engineer
-base:        Bennett University, India
-uptime:      since 2023
-focus:
-  - training & shipping ML models
-  - full-stack products, Next.js → Postgres
-  - distributed systems & self-hosted infra
-currently:   building production ERPs and campus platforms
-stack_os:    ubuntu + docker + caddy + cloudflare tunnel
-motto:       "Control is an illusion. Ship anyway."
+user:      harsh_rana
+role:      full stack developer / ai-ml engineer
+base:      bennett university, india
+focus:     [ml models, full-stack products, distributed systems]
+now:       production ERPs and campus platforms
+infra:     ubuntu · docker · caddy · cloudflare tunnel
 ```
 
-<h2><img src="assets/h-stack.svg" alt="$ ls ./stack" height="45"/></h2>
+<br/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,cpp,html,css&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,tailwind,vite&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,mongodb,redis,firebase&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,fastapi,flask&theme=dark" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,linux,ubuntu,cloudflare,nginx,vercel,git,github,githubactions,bash&theme=dark" />
+<h3><img src="assets/h-stack.svg" height="30" alt="$ ls ./stack"/></h3>
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,tailwind,postgres,prisma,supabase,pytorch,tensorflow,docker,linux,cloudflare,githubactions&perline=8&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,tailwind,postgres,prisma,supabase,pytorch,tensorflow,docker,linux,cloudflare,githubactions&perline=8&theme=light" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind, PostgreSQL, Prisma, Supabase, PyTorch, TensorFlow, Docker, Linux, Cloudflare, GitHub Actions"/>
+  </picture>
 </p>
 
-<h2><img src="assets/h-deploy.svg" alt="$ ./deploy --featured" height="45"/></h2>
+<br/>
+
+<h3><img src="assets/h-deploy.svg" height="30" alt="$ ./deploy --featured"/></h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://buconnect.kiraserver.live"><img src="https://raw.githubusercontent.com/mrrobot-1001/Buconnect/main/docs/screenshots/banner.jpg" alt="BUConnect"></a>
-      <h3>🛰️ <a href="https://github.com/mrrobot-1001/Buconnect">BUConnect</a></h3>
-      Alumni &amp; student network: posts, mutual connections, messaging and notifications, mobile-first.<br><br>
-      <img src="https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/><br><br>
-      <a href="https://buconnect.kiraserver.live"><img src="https://img.shields.io/website?url=https%3A%2F%2Fbuconnect.kiraserver.live&label=LIVE&style=for-the-badge&up_color=00ff9c&labelColor=0d1117"/></a>
-      <a href="https://github.com/mrrobot-1001/Buconnect"><img src="https://img.shields.io/github/last-commit/mrrobot-1001/Buconnect?label=COMMIT&style=for-the-badge&color=00ff9c&labelColor=0d1117"/></a>
+      <h4><a href="https://github.com/mrrobot-1001/Buconnect">BUConnect</a></h4>
+      Alumni &amp; student network: posts, mutual connections, messaging and notifications, mobile-first.
+      <br/><br/>
+      <sub><code>Next.js 16</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Docker</code></sub>
+      <br/><br/>
+      <a href="https://buconnect.kiraserver.live"><img src="https://img.shields.io/website?url=https%3A%2F%2Fbuconnect.kiraserver.live&label=live&style=flat-square&up_color=57606a&down_color=8b949e&labelColor=24292f"/></a>
+      <a href="https://github.com/mrrobot-1001/Buconnect"><img src="https://img.shields.io/github/last-commit/mrrobot-1001/Buconnect?label=updated&style=flat-square&color=57606a&labelColor=24292f"/></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://showcase.kiraserver.live"><img src="https://raw.githubusercontent.com/mrrobot-1001/projectshowcasefullstack/main/docs/screenshots/banner.jpg" alt="Project Showcase"></a>
-      <h3>🏆 <a href="https://github.com/mrrobot-1001/projectshowcasefullstack">Project Showcase</a></h3>
-      University project showcase: team submissions, per-category voting, judge scoring, winners and an audited admin panel.<br><br>
-      <img src="https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs"/> <img src="https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react"/> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/><br><br>
-      <a href="https://showcase.kiraserver.live"><img src="https://img.shields.io/website?url=https%3A%2F%2Fshowcase.kiraserver.live&label=LIVE&style=for-the-badge&up_color=00ff9c&labelColor=0d1117"/></a>
-      <a href="https://github.com/mrrobot-1001/projectshowcasefullstack"><img src="https://img.shields.io/github/last-commit/mrrobot-1001/projectshowcasefullstack?label=COMMIT&style=for-the-badge&color=00ff9c&labelColor=0d1117"/></a>
+      <h4><a href="https://github.com/mrrobot-1001/projectshowcasefullstack">Project Showcase</a></h4>
+      University project showcase: team submissions, per-category voting, judge scoring, winners and an audited admin panel.
+      <br/><br/>
+      <sub><code>Next.js 16</code> <code>React 19</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Docker</code></sub>
+      <br/><br/>
+      <a href="https://showcase.kiraserver.live"><img src="https://img.shields.io/website?url=https%3A%2F%2Fshowcase.kiraserver.live&label=live&style=flat-square&up_color=57606a&down_color=8b949e&labelColor=24292f"/></a>
+      <a href="https://github.com/mrrobot-1001/projectshowcasefullstack"><img src="https://img.shields.io/github/last-commit/mrrobot-1001/projectshowcasefullstack?label=updated&style=flat-square&color=57606a&labelColor=24292f"/></a>
     </td>
   </tr>
 </table>
 
-> 🖥️ Both run on a self-managed Ubuntu server: Docker Compose, Caddy and a Cloudflare Tunnel, with nightly backups. Demo logins are in each project's README.
+<sub>Both run on a self-managed Ubuntu server: Docker Compose, Caddy and a Cloudflare Tunnel, with nightly backups. Demo logins are in each project's README.</sub>
 
 <details>
-<summary><b>📂 <code>$ ls ./more-projects</code></b></summary>
+<summary><sub><b>more projects</b></sub></summary>
 <br/>
 
 | Project | What it does | Stack |
@@ -88,31 +88,25 @@ motto:       "Control is an illusion. Ship anyway."
 
 </details>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%"/>
+<br/>
 
-<h2><img src="assets/h-top.svg" alt="$ top --user mrrobot-1001" height="45"/></h2>
-
-<p align="center">
-  <img src="profile-summary-card-output/github_dark/0-profile-details.svg" width="100%"/>
-</p>
-<p align="center">
-  <img src="profile-summary-card-output/github_dark/3-stats.svg" height="170"/>
-  <img src="profile-summary-card-output/github_dark/2-most-commit-language.svg" height="170"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=mrrobot-1001&theme=radical&background=0D1117&ring=00FF9C&fire=00FF9C&currStreakLabel=00FF9C&sideLabels=00FF9C&dates=8B949E&stroke=00FF9C&hide_border=true&date_format=j%20M%5B%20Y%5D" width="70%"/>
-</p>
-
-<h2><img src="assets/h-3d.svg" alt="$ render --3d contributions" height="45"/></h2>
+<h3><img src="assets/h-top.svg" height="30" alt="$ top --user mrrobot-1001"/></h3>
 
 <p align="center">
+  <img src="profile-3d-contrib/radar-mono.svg" width="48%" alt="contribution radar"/>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg"/>
-    <img src="profile-3d-contrib/profile-gitblock.svg" alt="3D contributions" width="100%"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=mrrobot-1001&background=00000000&border=30363d&stroke=30363d&ring=e6edf3&fire=e6edf3&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=e6edf3&sideLabels=8b949e&dates=6e7681&hide_border=true&date_format=j%20M%5B%20Y%5D"/>
+    <img src="https://streak-stats.demolab.com?user=mrrobot-1001&background=ffffff00&border=d0d7de&stroke=d0d7de&ring=24292f&fire=24292f&currStreakNum=1f2328&sideNums=1f2328&currStreakLabel=1f2328&sideLabels=57606a&dates=8c959f&hide_border=true&date_format=j%20M%5B%20Y%5D" width="48%" alt="streak"/>
   </picture>
 </p>
 
-<h2><img src="assets/h-snake.svg" alt="$ snake --eat commits" height="45"/></h2>
+<h3><img src="assets/h-3d.svg" height="30" alt="$ render --3d contributions"/></h3>
+
+<p align="center">
+  <img src="profile-3d-contrib/profile-mono.svg" width="100%" alt="3D contribution graph"/>
+</p>
+
+<h3><img src="assets/h-snake.svg" height="30" alt="$ snake --eat commits"/></h3>
 
 <p align="center">
   <picture>
@@ -121,8 +115,10 @@ motto:       "Control is an illusion. Ship anyway."
   </picture>
 </p>
 
-<p align="center">
-  <img src="assets/footer.svg" width="75%" alt="connection closed"/>
-</p>
+<br/>
 
-<img src="assets/banner-bottom.svg" width="100%" alt="dot-matrix ripple"/>
+<p align="center">
+  <img src="assets/footer.svg" width="66%" alt="connection closed"/>
+  <br/>
+  <img src="assets/banner-bottom.svg" width="100%" alt=""/>
+</p>

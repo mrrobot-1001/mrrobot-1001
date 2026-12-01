@@ -48,7 +48,8 @@ $ ..#.. .#### #.#.. .###. ..#.# ####. ..#..
 : ..... .##.. .##.. ..... .##.. .##.. ....."""
 FONT = {l[0]: l[2:].split() for l in G.splitlines()}
 FONT[" "] = ["....."] * 7
-GREEN, DIM = "#00ff9c", "#0f2a20"
+# lit dots follow the viewer's light/dark scheme; unlit dots are neutral grey so they suit both
+THEME = ".on{stroke:#1f2328}.muted{stroke:#8b949e}.off{fill:#8b949e;opacity:.16}@media (prefers-color-scheme:dark){.on{stroke:#e6edf3}}"
 
 
 def dots(path_pts):
@@ -64,12 +65,13 @@ def lit(text, p):
     return pts, cols
 
 
-def sign(name, lines, p, color=GREEN, cycle=4.0, loop=True, center=True):
+def sign(name, lines, p, muted=False, cycle=4.0, loop=True, center=True):
     """LED sign. Each line wipes in left to right; several lines take turns."""
     parsed = [lit(t, p) for t in lines]
     cols = max(c for _, c in parsed)
     W, H = (cols + 2) * p, 9 * p
     n, body = len(lines), []
+    cls = "muted" if muted else "on"
     for k, (pts, c) in enumerate(parsed):
         off = ((cols - c) // 2) * p if center else 0
         w = (c + 2) * p
@@ -82,12 +84,12 @@ def sign(name, lines, p, color=GREEN, cycle=4.0, loop=True, center=True):
             anim = f'<animate attributeName="width" from="0" to="{w}" dur="{len(lines[k]) * 0.06 + 0.4:.2f}s" fill="freeze"/>'
         body.append(
             f'<clipPath id="c{k}"><rect x="0" y="0" width="0" height="{H}">{anim}</rect></clipPath>'
-            f'<path clip-path="url(#c{k})" transform="translate({off} 0)" d="{dots(pts)}" stroke="{color}" stroke-width="{p * 0.8:g}" stroke-linecap="round" filter="url(#g)"/>'
+            f'<path clip-path="url(#c{k})" transform="translate({off} 0)" class="{cls}" d="{dots(pts)}" stroke-width="{p * 0.72:g}" stroke-linecap="round"/>'
         )
+    grid = "".join(f'<circle class="off" cx="{x}" cy="{y}" r="{p * 0.3:g}"/>' for x in (0, p) for y in (0, p))
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
-<defs><pattern id="m" width="{p}" height="{p}" patternUnits="userSpaceOnUse"><circle cx="0" cy="0" r="{p * 0.38:g}" fill="{DIM}"/><circle cx="{p}" cy="0" r="{p * 0.38:g}" fill="{DIM}"/><circle cx="0" cy="{p}" r="{p * 0.38:g}" fill="{DIM}"/><circle cx="{p}" cy="{p}" r="{p * 0.38:g}" fill="{DIM}"/></pattern>
-<filter id="g" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="{p * 0.35:g}" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<style>path{{animation:f 3s ease-in-out infinite}}@keyframes f{{50%{{opacity:.75}}}}</style></defs>
+<defs><pattern id="m" width="{p}" height="{p}" patternUnits="userSpaceOnUse">{grid}</pattern>
+<style>{THEME}</style></defs>
 <rect x="{p / 2:g}" y="{p / 2:g}" width="{W - p:g}" height="{H - p:g}" fill="url(#m)"/>
 {"".join(body)}
 </svg>'''
@@ -103,22 +105,21 @@ def ripple(name, W, H, p, period=4.0):
             d = math.hypot((x - cx) / 1.0, (y - cy) * 2.2)
             bands.setdefault(int(d / (p * 1.6)) % n, []).append((x, y))
     css = "".join(f".b{k}{{animation-delay:-{period * (1 - k / n):.3f}s}}" for k in bands)
-    paths = "".join(f'<path class="d b{k}" d="{dots(v)}"/>' for k, v in sorted(bands.items()))
+    paths = "".join(f'<path class="on d b{k}" d="{dots(v)}"/>' for k, v in sorted(bands.items()))
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
-<style>.d{{stroke:{GREEN};stroke-width:{p * 0.62:g};stroke-linecap:round;opacity:.07;animation:r {period}s linear infinite}}@keyframes r{{0%{{opacity:.07}}12%{{opacity:.95}}30%{{opacity:.25}}100%{{opacity:.07}}}}{css}</style>
-<rect width="{W}" height="{H}" fill="#050807"/>
+<style>{THEME}.d{{stroke-width:{p * 0.4:g};stroke-linecap:round;opacity:.08;animation:r {period}s ease-out infinite}}@keyframes r{{0%{{opacity:.08}}10%{{opacity:.55}}35%{{opacity:.12}}100%{{opacity:.08}}}}{css}</style>
 {paths}
 </svg>'''
     open(f"assets/{name}.svg", "w").write(svg)
 
 
 if __name__ == "__main__":
-    ripple("banner-top", 1200, 200, 10)
-    ripple("banner-bottom", 1200, 90, 10)
+    ripple("banner-top", 1200, 140, 12)
+    ripple("banner-bottom", 1200, 60, 12)
     sign("name", ["HARSH RANA"], 14, loop=False)
     sign("tagline", ["> INITIALIZING NEURAL LINK...", "> FULL STACK DEVELOPER", "> TRAINING MODELS. SCALING SYSTEMS.",
                      "> AI/ML + FULL STACK + SYSTEM DESIGN", "> SELF-HOSTING ON BARE METAL", "> ACCESS GRANTED. WELCOME, FRIEND."], 4)
-    sign("footer", ["// WIDGETS REGENERATE EVERY 12H VIA GITHUB ACTIONS", "// CONNECTION CLOSED. SEE YOU IN THE COMMIT LOG."], 3, color="#8b949e")
+    sign("footer", ["// WIDGETS REGENERATE EVERY 12H VIA GITHUB ACTIONS", "// CONNECTION CLOSED. SEE YOU IN THE COMMIT LOG."], 3, muted=True)
     for f, t in {"h-whoami": "$ whoami", "h-stack": "$ ls ./stack", "h-deploy": "$ ./deploy --featured", "h-top": "$ top --user mrrobot-1001",
                  "h-3d": "$ render --3d contributions", "h-snake": "$ snake --eat commits"}.items():
         sign(f, [t], 5, loop=False, center=False)
