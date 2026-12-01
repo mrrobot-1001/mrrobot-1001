@@ -35,12 +35,32 @@ infra:     ubuntu · docker · caddy · cloudflare tunnel
 
 <h3><img src="assets/h-stack.svg" height="30" alt="$ ls ./stack"/></h3>
 
-<p align="left">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,tailwind,postgres,prisma,supabase,pytorch,tensorflow,docker,linux,cloudflare,githubactions&perline=8&theme=dark"/>
-    <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,tailwind,postgres,prisma,supabase,pytorch,tensorflow,docker,linux,cloudflare,githubactions&perline=8&theme=light" alt="TypeScript, JavaScript, Python, React, Next.js, Node.js, Tailwind, PostgreSQL, Prisma, Supabase, PyTorch, TensorFlow, Docker, Linux, Cloudflare, GitHub Actions"/>
-  </picture>
-</p>
+<table>
+  <tr>
+    <td width="36%" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython&theme=dark"/><img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpython&theme=light" height="40" alt="TypeScript, JavaScript, Python"/></picture></td>
+    <td valign="middle"><b>Languages</b><br/><sub>TypeScript for every web product I ship. Python for ML, data pipelines and the CLI trading bot.</sub></td>
+  </tr>
+  <tr>
+    <td width="36%" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cvite&theme=dark"/><img src="https://skillicons.dev/icons?i=react%2Cnextjs%2Ctailwind%2Cvite&theme=light" height="40" alt="React, Next.js, Tailwind CSS, Vite"/></picture></td>
+    <td valign="middle"><b>Frontend</b><br/><sub>Next.js 16 + React 19 with Radix primitives, <code>react-hook-form</code> + <code>zod</code> validation and Recharts. GSAP ScrollTrigger + Lenis for the scroll work on my portfolio.</sub></td>
+  </tr>
+  <tr>
+    <td width="36%" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs%2Cpostgres%2Cprisma%2Csupabase%2Cfastapi&theme=dark"/><img src="https://skillicons.dev/icons?i=nodejs%2Cpostgres%2Cprisma%2Csupabase%2Cfastapi&theme=light" height="40" alt="Node.js, PostgreSQL, Prisma, Supabase, FastAPI"/></picture></td>
+    <td valign="middle"><b>Backend &amp; data</b><br/><sub>PostgreSQL in everything: Prisma in BUConnect, the <code>postgres</code> driver in Project Showcase, <code>pg</code> in a CRM. Auth with <code>jose</code> JWTs + bcrypt. Supabase for a production ERP. FastAPI for model services.</sub></td>
+  </tr>
+  <tr>
+    <td width="36%" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Csklearn%2Copencv&theme=dark"/><img src="https://skillicons.dev/icons?i=pytorch%2Csklearn%2Copencv&theme=light" height="40" alt="PyTorch, scikit-learn, OpenCV"/></picture></td>
+    <td valign="middle"><b>ML &amp; AI</b><br/><sub>PyTorch + Hugging Face Transformers with EasyOCR for Hindi meme classification and document processing, exported to ONNX. scikit-learn models served over FastAPI with Prometheus metrics. Gemini API for MCQ generation.</sub></td>
+  </tr>
+  <tr>
+    <td width="36%" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tauri&theme=dark"/><img src="https://skillicons.dev/icons?i=tauri&theme=light" height="40" alt="Tauri"/></picture></td>
+    <td valign="middle"><b>Desktop</b><br/><sub>Tauri + React for an offline notes app: Tiptap editor, PDF viewer and in-app OCR with <code>tesseract.js</code>.</sub></td>
+  </tr>
+  <tr>
+    <td width="36%" valign="middle"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Cubuntu%2Ccloudflare%2Cgithubactions%2Cvercel&theme=dark"/><img src="https://skillicons.dev/icons?i=docker%2Cubuntu%2Ccloudflare%2Cgithubactions%2Cvercel&theme=light" height="40" alt="Docker, Ubuntu, Cloudflare, GitHub Actions, Vercel"/></picture></td>
+    <td valign="middle"><b>Infra</b><br/><sub>My own Ubuntu server: Docker Compose, Caddy reverse proxy, Cloudflare Tunnel and nightly backups. Vercel for static sites. GitHub Actions builds the widgets on this page.</sub></td>
+  </tr>
+</table>
 
 <br/>
 
