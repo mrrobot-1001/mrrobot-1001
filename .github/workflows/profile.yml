@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/profile.yml"]
+    paths: [".github/workflows/profile.yml", "scripts/frame_snake.py"]
 
 permissions:
   contents: write
@@ -19,12 +19,15 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
       - uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/snake-dark.svg?palette=github-dark&color_snake=#f0f6fc&color_dots=#161b22,#30363d,#6e7681,#b1bac4,#f0f6fc
             dist/snake-light.svg?palette=github-light&color_snake=#24292f&color_dots=#eaeef2,#d0d7de,#8c959f,#57606a,#24292f
+      - name: Frame snake
+        run: python3 scripts/frame_snake.py dist/snake-dark.svg dist/snake-light.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
