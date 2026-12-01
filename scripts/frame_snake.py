@@ -3,6 +3,7 @@ Usage: python3 scripts/frame_snake.py dist/snake-dark.svg dist/snake-light.svg""
 import re, sys
 
 PAD = 6  # gap between snake lane and frame
+assert sys.argv[1:], "pass the snake SVG paths"
 
 for path in sys.argv[1:]:
     s = open(path).read()

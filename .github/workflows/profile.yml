@@ -27,7 +27,8 @@ jobs:
             dist/snake-dark.svg?palette=github-dark&color_snake=#f0f6fc&color_dots=#161b22,#30363d,#6e7681,#b1bac4,#f0f6fc
             dist/snake-light.svg?palette=github-light&color_snake=#24292f&color_dots=#eaeef2,#d0d7de,#8c959f,#57606a,#24292f
       - name: Frame snake
-        run: sudo python3 scripts/frame_snake.py # snk runs in Docker, so dist/ is root-owned dist/snake-dark.svg dist/snake-light.svg
+        # snk runs in Docker, so dist/ is root-owned
+        run: sudo python3 scripts/frame_snake.py dist/snake-dark.svg dist/snake-light.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
@@ -49,8 +50,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git pull --rebase
-          git rm -rq --ignore-unmatch profile-summary-card-output
           git add profile-3d-contrib
-          git diff --cached --quiet || git commit -m "chore: refresh 3D contribution graph"
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: refresh 3D contribution graph"
+          git pull --rebase
           git push
